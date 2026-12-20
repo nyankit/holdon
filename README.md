@@ -1,23 +1,20 @@
 <p align="center"> 
-  <img src="https://64.media.tumblr.com/192ff15a9910ff61d169096e17601a1c/3f253845fac1a5d4-b8/s2048x3072/95cd16153d64a9ac0a20292485ef5a82b3873425.pnj" width="549" />
+  <img src="https://64.media.tumblr.com/192ff15a9910ff61d169096e17601a1c/3f253845fac1a5d4-b8/s2048x3072/95cd16153d64a9ac0a20292485ef5a82b3873425.pnj" width="660" />
   
-<img src="https://64.media.tumblr.com/fd10ddff911819ae974998aa3e3d4320/4a6f4571fda18ce1-c1/s640x960/98ea158e7c8e7281bc26998708bb41cc805e53aa.gifv" width="245" />
-
-<img src="https://media.discordapp.net/attachments/1427607245717377105/1582133857988116510/New_Project_21ACDBC-ezgif.com-optimize.gif?ex=6b28e4ba&is=6b27933a&hm=82118fecf14414e9908ac3fbb675e32648a16e674c9a02ddd83b3da0dcc568e2" width="210" />
+<p align="center">
+<img src="https://64.media.tumblr.com/fd10ddff911819ae974998aa3e3d4320/4a6f4571fda18ce1-c1/s640x960/98ea158e7c8e7281bc26998708bb41cc805e53aa.gifv" width="510" />
+  
+<p align="center">
+<img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/u/cee0cda9-1b34-42e7-9a3b-f9c3fdc9797f/urbr0.png/v1/fill/w_346,h_395/hatredbysobi_photoroom_by_daintymwinii2_dnjrdl5-fullview.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9Mzk1IiwicGF0aCI6Ii91L2NlZTBjZGE5LTFiMzQtNDJlNy05YTNiLWY5YzNmZGM5Nzk3Zi91cmJyMC5wbmciLCJ3aWR0aCI6Ijw9MzQ2In1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmltYWdlLm9wZXJhdGlvbnMiXX0.KaSjG_RYZuvzCfFT3u7d2JGETTyJzd71nF4ptIAMfLA" width="290" />
 
 
  <p align="center"> 
-  <img src="https://64.media.tumblr.com/88130413fece039599c6187f35322268/76f6621c96c1ea9f-0a/s2048x3072/6255fd20b4e3f504a9ecc99443bca43882cb2e7d.pnj" width="219" />
+  <img src="https://64.media.tumblr.com/b5737664bd1d3fe3652570e0abc3da70/70421bd49f4050eb-c4/s2048x3072/6dd20419544981737e85b84ce98655edd9528e91.pnj" width="219" />
 
 <p align="center">
-  <a href="https://www.pinterest.com/blanketbows/">𝔭𝔦𝔫𝔱𝔢𝔯𝔢𝔰𝔱</a>  ♡
-  <a href="https://guns.lol/nyankitatu">𝔤𝔲𝔫𝔰𝔩𝔬𝔩</a>  ♡
-
-<div align="center">
-
-[<img src="https://github.com/user-attachments/assets/383c1a9d-a090-428f-aa51-244d4d1a9156" width="190">](https:///pronouns.cc/@pupwood)
-[<img src="https://github.com/user-attachments/assets/bcd199bb-7a2a-4774-abf6-8d1a4e994c72" width="220">](https:///nyankweotu.straw.page/)
-[<img src="https://github.com/user-attachments/assets/1d74605e-c72a-4a7f-9543-3d8dfa302d9b" width="190">](https:///bottleofmilkchan.atabook.org/)
+  <a href="https://poisonedritualx.straw.page/">🇸‌🇹‌🇷‌🇦‌🇼‌🇵‌🇦‌🇬‌🇪‌</a>  ♡
+  <a href="https://guns.lol/nyankitatu">🇬‌🇺‌🇳‌🇸‌.🇱‌🇴‌🇱‌</a>  
+<a href="https:///bottleofmilkchan.atabook.org/">
 
 </div>
 
@@ -46,12 +43,9 @@ $${\color{#8FA5F4}\space i\space might\space not\space defend\space anyone,\spac
 </details> </div>
 
 <div align="center">
-  <img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/cee0cda9-1b34-42e7-9a3b-f9c3fdc9797f/dmvibdt-00855476-b02a-4455-92b2-98b6aa679025.png/v1/fill/w_347,h_564/21_09_2026_20_33_55_rec_removebg_preview_by_daintymwinii2_dmvibdt-fullview.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NTY0IiwicGF0aCI6Ii9mL2NlZTBjZGE5LTFiMzQtNDJlNy05YTNiLWY5YzNmZGM5Nzk3Zi9kbXZpYmR0LTAwODU1NDc2LWIwMmEtNDQ1NS05MmIyLTk4YjZhYTY3OTAyNS5wbmciLCJ3aWR0aCI6Ijw9MzQ3In1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmltYWdlLm9wZXJhdGlvbnMiXX0.fpi270YBphoCSfmvASuGZZklnBfl48wYsZbMt_SFsHY" width="219" />
+  <img src="https://media.discordapp.net/attachments/1427607245717377105/1582133857988116510/New_Project_21ACDBC-ezgif.com-optimize.gif?ex=6b28e4ba&is=6b27933a&hm=82118fecf14414e9908ac3fbb675e32648a16e674c9a02ddd83b3da0dcc568e2" width="219" />
 </div>
 
-<p align="center">
-$${\color{#8FA5F4}ic;\space me\space }$$
-</div>
 
 </details> </div>
 
