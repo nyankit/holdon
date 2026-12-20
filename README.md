@@ -22,35 +22,34 @@
 <details> <summary>$${\color{#FCDFA6}short\space info}$$</summary>
 
 <img src="https://64.media.tumblr.com/b5c499278243918bd2a99d8807aee064/c5589d06ec5bf682-75/s500x750/dac8696c5d21630e8d822b1254a53ef17ddd358b.gifv" width="69"/>
-$${\color{#FCDFA6}Do\space not\space mention\space c.ai\space or\space other\space apps\space similar\space on\space me.}$$ <img src="https://64.media.tumblr.com/8ffef5cf0233f3a009502fc53565aa60/c5589d06ec5bf682-42/s500x750/f9c3b8cc2ebee1b3c5709c30e3d8942b0ac8f8d4.gifv" width="69"/>
+$${\color{#FCDFA6}Don't\space mention\space not\space c.ai\space or\space or\space similar\space apps\space to\space me.}$$ <img src="https://64.media.tumblr.com/8ffef5cf0233f3a009502fc53565aa60/c5589d06ec5bf682-42/s500x750/f9c3b8cc2ebee1b3c5709c30e3d8942b0ac8f8d4.gifv" width="69"/>
 
-$${\color{#FCDFA6}Dncopy\space my\space ponies\space and\space no\space inspo\space unless\space friends.}$$
+$${\color{#FCDFA6}DNCopy\space my\space ponies\space and\space no\space inspo\space unless\space friends.}$$
 
-$${\color{#F4B886}If\space i\space dont\space respond\space im\space probably\space afk/offtab,\space Then\space w2i.}$$
+$${\color{#F4B886}If\space i\space dont\space respond\space i'm\space probably\space AFK/offtab,\space Then\space W2I.}$$
 
-$${\color{#F4B886}TFC\space fans\space iwec\space unless\space friends\space please.}$$
+$${\color{#F4B886}TFC\space fans\space IWVEC\space unless\space friends\space please.\space or\space just\space DNI.\space /srs.}$$
 
-$${\color{#8FA5F4}C+H\space freely\space even\space if\space on\space DNI\space or\space other.}$$
-
-$${\color{#8FA5F4}i'll\space be\space honest,\space if\space you\space try\space to\space involve\space me\space in\space a\space situation}$$
+$${\color{#8FA5F4}C+H\space freely\space even\space if\space on\space DNI\space or\space other\space unless\space i'm\space with\space my\space friends.}$$
 
 $${\color{#8FA5F4}Please\space do\space not\space involve\space me\space on\space these\space dumb\space situations/dramas.}$$
 
-$${\color{#8FA5F4}\space i\space am\space very\space uncomfortable\space with\space it.}$$
+$${\color{#8FA5F4}\space I\space am\space extremely\space uncomfortable\space with\space it.}$$
 
-$${\color{#8FA5F4}\space i\space might\space not\space defend\space anyone,\space ok?.}$$
+$${\color{#8FA5F4}\space I\space wont\space defend\space anyone\space unless\space \space it's\space strictly\space necessary.}$$
 
 </details> </div>
 
 <div align="center">
-  <img src="https://media.discordapp.net/attachments/1427607245717377105/1582133857988116510/New_Project_21ACDBC-ezgif.com-optimize.gif?ex=6b28e4ba&is=6b27933a&hm=82118fecf14414e9908ac3fbb675e32648a16e674c9a02ddd83b3da0dcc568e2" width="219" />
+  <img src="https://media.discordapp.net/attachments/1427607245717377105/1582133857988116510/New_Project_21ACDBC-ezgif.com-optimize.gif?ex=6b28e4ba&is=6b27933a&hm=82118fecf14414e9908ac3fbb675e32648a16e674c9a02ddd83b3da0dcc568e2" width="510" />
 </div>
 
 
 </details> </div>
 
 <p align="center">
-  <img src="https://64.media.tumblr.com/0d4d77442db763030e21920ff0a6bec8/a0685db9deec1df4-d6/s1280x1920/6aeee8e57b8dea0c790f5dc818eabba010288bac.pnj" width="549" />
+  
+  <img src="https://64.media.tumblr.com/88844d7e3473624c7ef716491a6df08f/de8b73b346a9857d-3c/s2048x3072/7363abe278728b13deddb3a230ee77ec855c94e6.pnj" width="549" />
 
 <div align="center">
 <img src="https://64.media.tumblr.com/1b3f863c73b7391a1703c8359fe2ef68/95c6047bb46dec32-0d/s2048x3072/ab42970518ce197f177f907f54f662fccc86b726.pnj" />
