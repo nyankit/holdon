@@ -41,7 +41,7 @@ $${\color{#8FA5F4}\space I\space wont\space defend\space anyone\space unless\spa
 </details> </div>
 
 <div align="center">
-  <img src="https://media.discordapp.net/attachments/1427607245717377105/1582133857988116510/New_Project_21ACDBC-ezgif.com-optimize.gif?ex=6b28e4ba&is=6b27933a&hm=82118fecf14414e9908ac3fbb675e32648a16e674c9a02ddd83b3da0dcc568e2" width="510" />
+  <img src="https://media.discordapp.net/attachments/1427607245717377105/1582133858428784831/New_Project_75A725E-ezgif.com-effects.gif?ex=6b2a363a&is=6b28e4ba&hm=43072befb1811a291c0a184051fabc987bf9a32ad6506e525b61fb1b2c34947f" width="510" />
 </div>
 
 
@@ -49,7 +49,7 @@ $${\color{#8FA5F4}\space I\space wont\space defend\space anyone\space unless\spa
 
 <p align="center">
   
-  <img src="https://64.media.tumblr.com/88844d7e3473624c7ef716491a6df08f/de8b73b346a9857d-3c/s2048x3072/7363abe278728b13deddb3a230ee77ec855c94e6.pnj" width="549" />
+  <img src="https://media.discordapp.net/attachments/1427607245717377105/1582133858428784831/New_Project_75A725E-ezgif.com-effects.gif?ex=6b2a363a&is=6b28e4ba&hm=43072befb1811a291c0a184051fabc987bf9a32ad6506e525b61fb1b2c34947f" width="549" />
 
 <div align="center">
 <img src="https://64.media.tumblr.com/1b3f863c73b7391a1703c8359fe2ef68/95c6047bb46dec32-0d/s2048x3072/ab42970518ce197f177f907f54f662fccc86b726.pnj" />
