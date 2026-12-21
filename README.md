@@ -49,7 +49,7 @@ $${\color{#941919}\space I\space wont\space defend\space anyone\space unless\spa
 
 <p align="center">
   
-  <img src="https://media.discordapp.net/attachments/1427607245717377105/1582133858428784831/New_Project_75A725E-ezgif.com-effects.gif?ex=6b2a363a&is=6b28e4ba&hm=43072befb1811a291c0a184051fabc987bf9a32ad6506e525b61fb1b2c34947f" width="549" />
+  <img src="https://media.discordapp.net/attachments/1427607245717377105/1582133858428784831/New_Project_75A725E-ezgif.com-effects.gif?ex=6b2a363a&is=6b28e4ba&hm=43072befb1811a291c0a184051fabc987bf9a32ad6506e525b61fb1b2c34947f" width="489" />
 
 <div align="center">
 <img src="https://64.media.tumblr.com/897dd37e07ab3d2977741b4bbf9c80d0/71014e96892e1729-09/s2048x3072/fe82c39cbc91a8aa9f52c293896683ef3d050a21.pnj" />
