@@ -2,7 +2,7 @@
   <img src="https://64.media.tumblr.com/192ff15a9910ff61d169096e17601a1c/3f253845fac1a5d4-b8/s2048x3072/95cd16153d64a9ac0a20292485ef5a82b3873425.pnj" width="660" />
   
 <p align="center">
-<img src="https://64.media.tumblr.com/fd10ddff911819ae974998aa3e3d4320/4a6f4571fda18ce1-c1/s640x960/98ea158e7c8e7281bc26998708bb41cc805e53aa.gifv" width="510" />
+<img src="https://64.media.tumblr.com/9c07562e8d44ca6562b9fa8b4e4bcd46/c406d4852585ec68-70/s2048x3072/517c1f7cff7577dd1ef14c393ee03bd365cddd6c.jpg" width="510" />
   
 <p align="center">
 <img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/u/cee0cda9-1b34-42e7-9a3b-f9c3fdc9797f/urbr0.png/v1/fill/w_346,h_395/hatredbysobi_photoroom_by_daintymwinii2_dnjrdl5-fullview.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9Mzk1IiwicGF0aCI6Ii91L2NlZTBjZGE5LTFiMzQtNDJlNy05YTNiLWY5YzNmZGM5Nzk3Zi91cmJyMC5wbmciLCJ3aWR0aCI6Ijw9MzQ2In1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmltYWdlLm9wZXJhdGlvbnMiXX0.KaSjG_RYZuvzCfFT3u7d2JGETTyJzd71nF4ptIAMfLA" width="290" />
