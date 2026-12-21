@@ -19,24 +19,24 @@
 </div>
 
 <div align="center">
-<details> <summary>$${\color{#FCDFA6}short\space info}$$</summary>
+<details> <summary>$${\color{#821733}Quick\space info}$$</summary>
 
-<img src="https://64.media.tumblr.com/b5c499278243918bd2a99d8807aee064/c5589d06ec5bf682-75/s500x750/dac8696c5d21630e8d822b1254a53ef17ddd358b.gifv" width="69"/>
-$${\color{#FCDFA6}Don't\space mention\space not\space c.ai\space or\space or\space similar\space apps\space to\space me.}$$ <img src="https://64.media.tumblr.com/8ffef5cf0233f3a009502fc53565aa60/c5589d06ec5bf682-42/s500x750/f9c3b8cc2ebee1b3c5709c30e3d8942b0ac8f8d4.gifv" width="69"/>
+<img src="https://64.media.tumblr.com/2856adc7d90c1735fc31a7fdd1b303dc/b22b06c4fc403144-e1/s400x600/191d8681ccfe72e8c737ab421c9175955b02e2e0.gifv" width="69"/>
+$${\color{#821733}Don't\space mention\space not\space c.ai\space or\space or\space similar\space apps\space to\space me.}$$ <img src="https://64.media.tumblr.com/93369d8298f3de077ef6724475a86acc/b22b06c4fc403144-ad/s400x600/32f54fa1a97cc5026a36868e574cdef235bf5c27.gifv" width="69"/>
 
-$${\color{#FCDFA6}DNCopy\space my\space ponies\space and\space no\space inspo\space unless\space friends.}$$
+$${\color{#821733}DNCopy\space my\space ponies\space and\space no\space inspo\space unless\space friends.}$$
 
-$${\color{#F4B886}If\space i\space dont\space respond\space i'm\space probably\space AFK/offtab,\space Then\space W2I.}$$
+$${\color{#7e0020}If\space i\space dont\space respond\space i'm\space probably\space AFK/offtab,\space Then\space W2I.}$$
 
-$${\color{#F4B886}TFC\space fans\space IWVEC\space unless\space friends\space please.\space or\space just\space DNI.\space /srs.}$$
+$${\color{#7e0020}TFC\space fans\space IWVEC\space unless\space friends\space please.\space or\space just\space DNI.\space /srs.}$$
 
-$${\color{#8FA5F4}C+H\space freely\space even\space if\space on\space DNI\space or\space other\space unless\space i'm\space with\space my\space friends.}$$
+$${\color{#7e0020}C+H\space freely\space even\space if\space on\space DNI\space or\space other\space unless\space i'm\space with\space my\space friends.}$$
 
-$${\color{#8FA5F4}Please\space do\space not\space involve\space me\space on\space these\space dumb\space situations/dramas.}$$
+$${\color{#941919}Please\space do\space not\space involve\space me\space on\space these\space dumb\space situations/dramas.}$$
 
-$${\color{#8FA5F4}\space I\space am\space extremely\space uncomfortable\space with\space it.}$$
+$${\color{#941919}\space I\space am\space extremely\space uncomfortable\space with\space it.}$$
 
-$${\color{#8FA5F4}\space I\space wont\space defend\space anyone\space unless\space \space it's\space strictly\space necessary.}$$
+$${\color{#941919}\space I\space wont\space defend\space anyone\space unless\space \space it's\space strictly\space necessary.}$$
 
 </details> </div>
 
@@ -52,4 +52,4 @@ $${\color{#8FA5F4}\space I\space wont\space defend\space anyone\space unless\spa
   <img src="https://media.discordapp.net/attachments/1427607245717377105/1582133858428784831/New_Project_75A725E-ezgif.com-effects.gif?ex=6b2a363a&is=6b28e4ba&hm=43072befb1811a291c0a184051fabc987bf9a32ad6506e525b61fb1b2c34947f" width="549" />
 
 <div align="center">
-<img src="https://64.media.tumblr.com/1b3f863c73b7391a1703c8359fe2ef68/95c6047bb46dec32-0d/s2048x3072/ab42970518ce197f177f907f54f662fccc86b726.pnj" />
+<img src="https://64.media.tumblr.com/897dd37e07ab3d2977741b4bbf9c80d0/71014e96892e1729-09/s2048x3072/fe82c39cbc91a8aa9f52c293896683ef3d050a21.pnj" />
