@@ -22,15 +22,15 @@
 <details> <summary>$${\color{#821733}Quick\space info}$$</summary>
 
 <img src="https://64.media.tumblr.com/2856adc7d90c1735fc31a7fdd1b303dc/b22b06c4fc403144-e1/s400x600/191d8681ccfe72e8c737ab421c9175955b02e2e0.gifv" width="69"/>
-$${\color{#821733}Don't\space mention\space not\space c.ai\space or\space or\space similar\space apps\space to\space me.}$$ <img src="https://64.media.tumblr.com/93369d8298f3de077ef6724475a86acc/b22b06c4fc403144-ad/s400x600/32f54fa1a97cc5026a36868e574cdef235bf5c27.gifv" width="69"/>
+$${\color{#861414}Don't\space mention\space not\space c.ai\space or\space or\space similar\space apps\space to\space me.}$$ <img src="https://64.media.tumblr.com/93369d8298f3de077ef6724475a86acc/b22b06c4fc403144-ad/s400x600/32f54fa1a97cc5026a36868e574cdef235bf5c27.gifv" width="69"/>
 
-$${\color{#821733}DNCopy\space my\space ponies\space and\space no\space inspo\space unless\space friends.}$$
+$${\color{#861414}DNCopy\space my\space ponies\space and\space no\space inspo\space unless\space friends.}$$
 
-$${\color{#7e0020}If\space i\space dont\space respond\space i'm\space probably\space AFK/offtab,\space Then\space W2I.}$$
+$${\color{#AD1F1F}If\space i\space dont\space respond\space i'm\space probably\space AFK/offtab,\space Then\space W2I.}$$
 
-$${\color{#7e0020}TFC\space fans\space IWVEC\space unless\space friends\space please.\space or\space just\space DNI.\space /srs.}$$
+$${\color{#AD1F1F}TFC\space fans\space IWVEC\space unless\space friends\space please.\space or\space just\space DNI.\space /srs.}$$
 
-$${\color{#7e0020}C+H\space freely\space even\space if\space on\space DNI\space or\space other\space unless\space i'm\space with\space my\space friends.}$$
+$${\color{#AD1F1F}C+H\space freely\space even\space if\space on\space DNI\space or\space other\space unless\space i'm\space with\space my\space friends.}$$
 
 $${\color{#941919}Please\space do\space not\space involve\space me\space on\space these\space dumb\space situations/dramas.}$$
 
